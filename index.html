@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">ChatVerse</div>
+    <div class="user-info">
+      <img id="userAvatar" src="assets/default-avatar.png" class="avatar">
+      <span id="usernameDisplay">Guest</span>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar-left">
+      <div class="section-title">Rooms</div>
+      <ul id="roomList">
+        <li class="room active">Public Lobby</li>
+        <li class="room">Tech Talk</li>
+        <li class="room">Gaming</li>
+        <li class="room">Random</li>
+      </ul>
+
+      <div class="section-title">Online Users</div>
+      <ul id="userList">
+        <!-- Filled dynamically -->
+      </ul>
+    </aside>
+
+    <!-- MAIN CHAT AREA -->
+    <main class="chat-area">
+      <div id="messages"></div>
+
+      <!-- Typing Indicator -->
+      <div id="typingIndicator" class="typing">Someone is typing...</div>
+
+      <!-- Message Input -->
+      <div class="chat-input">
+        <input id="messageInput" type="text" placeholder="Type a message..." />
+        <input id="fileInput" type="file" hidden>
+        <button id="fileBtn">📎</button>
+        <button id="sendBtn">Send</button>
+      </div>
+    </main>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside class="sidebar-right">
+      <div class="section-title">Shared Files</div>
+      <div id="fileGallery"></div>
+    </aside>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
